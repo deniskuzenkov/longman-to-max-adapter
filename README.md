@@ -1,0 +1,1 @@
+# longman-to-max-adapter
